@@ -17,3 +17,65 @@ body {
   outline: 2px solid var(--gamma);
   outline-offset: 2px;
 }
+
+/* — Motion como dado (DESIGN-SYSTEM.md §5) — */
+
+@keyframes gamma-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    filter: drop-shadow(0 0 0 transparent);
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px color-mix(in srgb, var(--gamma) 60%, transparent));
+  }
+}
+
+@keyframes gamma-glitch {
+  0% {
+    transform: translate(0, 0);
+    text-shadow: none;
+    color: var(--gamma);
+  }
+  20% {
+    transform: translate(-2px, 1px);
+    text-shadow:
+      2px 0 var(--magenta),
+      -2px 0 var(--gamma);
+    color: var(--magenta);
+  }
+  40% {
+    transform: translate(2px, -1px);
+    text-shadow:
+      -2px 0 var(--magenta),
+      2px 0 var(--gamma);
+  }
+  60% {
+    transform: translate(-1px, 0);
+    text-shadow: 1px 0 var(--magenta);
+  }
+  100% {
+    transform: translate(0, 0);
+    text-shadow: none;
+    color: var(--magenta);
+  }
+}
+
+@keyframes waveform-bar {
+  0%,
+  100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-gamma-pulse,
+  .anim-gamma-glitch,
+  .anim-waveform-bar {
+    animation: none !important;
+  }
+}

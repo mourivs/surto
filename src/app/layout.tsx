@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Nav } from "@/components/site/Nav";
+import { Footer } from "@/components/site/Footer";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -18,7 +20,9 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className="h-full">
       <body className="min-h-full flex flex-col bg-blackout text-cream antialiased">
+        <Nav />
         {children}
+        <Footer />
       </body>
     </html>
   );
