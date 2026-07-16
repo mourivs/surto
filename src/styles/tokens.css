@@ -1,0 +1,142 @@
+/**
+ * tokens.css — ÚNICO lugar com valores de cor/espaço/tipografia da SURTO.
+ * Fonte de verdade: docs/DESIGN-SYSTEM.md
+ * Nenhum componente deve hardcodar cor, espaçamento ou fonte fora daqui.
+ */
+
+@font-face {
+  font-family: "Archivo Black";
+  src: url("/fonts/archivo-black.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/fonts/space-grotesk-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* — Cor (DESIGN-SYSTEM.md §1) — */
+  --blackout: #0a0a0a;
+  --carbon: #151515;
+  --carbon-2: #1e1e1e;
+  --line: #252525;
+  --gamma: #c6ff00;
+  --magenta: #ff2e88;
+  --cream: #f2f2f2;
+  --grey: #8a8a8a;
+  --grey-dim: #5a5a5a;
+
+  /* — Tipografia (§2) — */
+  --font-family-display: "Archivo Black", sans-serif;
+  --font-family-body: "Space Grotesk", sans-serif;
+
+  --fs-hero: clamp(44px, 7.4vw, 104px);
+  --fs-h1: clamp(30px, 3.6vw, 48px);
+  --fs-h2: 22px;
+  --fs-metric: clamp(32px, 4vw, 56px);
+  --fs-body: 16px;
+  --fs-body-sm: 14px;
+  --fs-label: 11px;
+  --fs-micro: 9px;
+
+  /* — Espaçamento (§3), escala base 4px — */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-11: 44px;
+  --sp-15: 60px;
+  --sp-20: 80px;
+  --sp-30: 120px;
+  --sp-45: 180px;
+
+  --content-max-width: 1180px;
+  --section-padding-y: clamp(90px, 12vh, 150px);
+  --section-padding-x: clamp(22px, 5vw, 50px);
+
+  /* — Motion (§5) — */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 180ms;
+  --dur: 350ms;
+  --dur-slow: 900ms;
+
+  --radius: 0px;
+}
+
+@theme inline {
+  --color-blackout: var(--blackout);
+  --color-carbon: var(--carbon);
+  --color-carbon-2: var(--carbon-2);
+  --color-line: var(--line);
+  --color-gamma: var(--gamma);
+  --color-magenta: var(--magenta);
+  --color-cream: var(--cream);
+  --color-grey: var(--grey);
+  --color-grey-dim: var(--grey-dim);
+
+  --font-display: var(--font-family-display);
+  --font-body: var(--font-family-body);
+
+  --text-hero: var(--fs-hero);
+  --text-h1: var(--fs-h1);
+  --text-h2: var(--fs-h2);
+  --text-metric: var(--fs-metric);
+  --text-body: var(--fs-body);
+  --text-body-sm: var(--fs-body-sm);
+  --text-label: var(--fs-label);
+  --text-micro: var(--fs-micro);
+
+  --spacing-1: var(--sp-1);
+  --spacing-2: var(--sp-2);
+  --spacing-3: var(--sp-3);
+  --spacing-4: var(--sp-4);
+  --spacing-6: var(--sp-6);
+  --spacing-8: var(--sp-8);
+  --spacing-11: var(--sp-11);
+  --spacing-15: var(--sp-15);
+  --spacing-20: var(--sp-20);
+  --spacing-30: var(--sp-30);
+  --spacing-45: var(--sp-45);
+
+  --radius-none: var(--radius);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
