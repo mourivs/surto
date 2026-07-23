@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/Button";
 export const metadata: Metadata = {
   title: "Tecnologia",
   description:
-    "Como o SURTO lê o estado neural: EEG, classificação on-device e o disparo do pico gama.",
+    "Como o SURTO lê o estado neural: EEG, classificação no aparelho e o disparo do pico gama.",
 };
 
 const pipeline = [
@@ -21,7 +21,7 @@ const pipeline = [
   {
     step: "02",
     title: "Classificação",
-    body: "Um classificador on-device — sem cloud, sem latência de rede — reconhece o padrão de onda e determina o estado.",
+    body: "Um classificador no aparelho, sem cloud, sem latência de rede, reconhece o padrão de onda e determina o estado.",
     wave: "beta" as const,
     state: "BETA" as const,
   },
@@ -37,20 +37,20 @@ const pipeline = [
 export default function TecnologiaPage() {
   return (
     <main className="flex flex-1 flex-col">
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line pt-[clamp(110px,16vh,160px)] pb-(--section-padding-y)">
         <div className="mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
           <Eyebrow>Tecnologia</Eyebrow>
           <h1 className="mt-6 max-w-2xl font-display text-hero uppercase leading-[0.95]">
             Como ele lê você.
           </h1>
           <p className="mt-6 max-w-lg text-body text-grey">
-            Não é adivinhação. É EEG de 6 canais, um classificador on-device
+            Não é adivinhação. É EEG de 6 canais, um classificador no aparelho
             e uma escala de três estados. Nenhum quarto estado existe.
           </p>
         </div>
       </section>
 
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line py-(--section-padding-y)">
         <div className="mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
           <div className="grid grid-cols-1 gap-px bg-line md:grid-cols-3">
             {pipeline.map((p) => (
@@ -70,7 +70,7 @@ export default function TecnologiaPage() {
         </div>
       </section>
 
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line py-(--section-padding-y)">
         <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-11 px-[clamp(22px,5vw,50px)] md:grid-cols-[1fr_2fr]">
           <Eyebrow>Sem quarto estado</Eyebrow>
           <div className="flex flex-col gap-6 text-h1 font-display uppercase leading-tight">
@@ -83,7 +83,7 @@ export default function TecnologiaPage() {
         </div>
       </section>
 
-      <section className="py-[--section-padding-y]">
+      <section className="py-(--section-padding-y)">
         <div className="mx-auto flex max-w-[1180px] flex-col items-start gap-8 px-[clamp(22px,5vw,50px)]">
           <h2 className="font-display text-h1 uppercase leading-tight">
             O dado é seu. A decisão também.

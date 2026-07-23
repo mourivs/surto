@@ -15,7 +15,7 @@ export function Metric({
 }: MetricProps) {
   return (
     <div className="flex flex-col gap-2">
-      <span className="text-micro uppercase tracking-[4px] text-grey-dim">
+      <span className="text-micro uppercase tracking-[1.5px] text-grey-dim">
         {label}
       </span>
       <span

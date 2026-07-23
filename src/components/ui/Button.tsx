@@ -4,7 +4,7 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 type Variant = "primary" | "ghost" | "danger";
 
 const base =
-  "inline-flex items-center justify-center whitespace-nowrap text-label font-bold uppercase tracking-[3px] px-[30px] py-4 transition-colors duration-[--dur-fast] ease-[--ease] disabled:opacity-40 disabled:pointer-events-none";
+  "inline-flex items-center justify-center whitespace-nowrap text-label font-bold uppercase tracking-[1px] px-[30px] py-4 transition-colors duration-(--dur-fast) ease-(--ease) disabled:opacity-40 disabled:pointer-events-none";
 
 const variants: Record<Variant, string> = {
   primary:

@@ -26,7 +26,7 @@ const estados = [
 
 export function Estados() {
   return (
-    <section className="relative border-b border-line bg-carbon py-[--section-padding-y]">
+    <section className="relative border-b border-line bg-carbon py-(--section-padding-y)">
       <Grain opacity={0.1} />
       <div className="relative mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
         <Eyebrow>Três estados. Nenhum quarto.</Eyebrow>
@@ -35,7 +35,7 @@ export function Estados() {
             <div key={e.state} className="flex flex-col gap-6 bg-blackout p-8">
               <div className="flex items-center justify-between">
                 <Badge state={e.state} />
-                <span className="text-micro uppercase tracking-[4px] text-grey-dim">
+                <span className="text-micro uppercase tracking-[1.5px] text-grey-dim">
                   {e.nome}
                 </span>
               </div>

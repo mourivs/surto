@@ -22,7 +22,7 @@ export function Nav() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-label uppercase tracking-[3px] text-grey hover:text-gamma transition-colors duration-[--dur-fast]"
+              className="text-label uppercase tracking-[1px] text-grey hover:text-gamma transition-colors duration-(--dur-fast)"
             >
               {link.label}
             </Link>

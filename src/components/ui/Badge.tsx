@@ -9,7 +9,7 @@ const styles: Record<NeuralState, string> = {
 export function Badge({ state }: { state: NeuralState }) {
   return (
     <span
-      className={`inline-block border px-3 py-1 text-micro font-medium uppercase tracking-[4px] ${styles[state]}`}
+      className={`inline-block border px-3 py-1 text-micro font-medium uppercase tracking-[1.5px] ${styles[state]}`}
     >
       {state}
     </span>

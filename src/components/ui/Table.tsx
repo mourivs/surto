@@ -18,7 +18,7 @@ export function Table<T>({ columns, rows, keyFor }: TableProps<T>) {
           {columns.map((col) => (
             <th
               key={col.header}
-              className={`text-label uppercase tracking-[3px] text-grey-dim py-3 font-medium ${
+              className={`text-label uppercase tracking-[1px] text-grey-dim py-3 font-medium ${
                 col.align === "right" ? "text-right" : "text-left"
               }`}
             >

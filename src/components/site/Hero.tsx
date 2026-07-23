@@ -19,7 +19,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-blackout via-blackout/70 to-blackout/20" />
       </div>
 
-      <div className="relative mx-auto flex max-w-[1180px] flex-col gap-8 px-[clamp(22px,5vw,50px)] py-[clamp(120px,18vh,220px)]">
+      <div className="relative mx-auto flex max-w-[1180px] flex-col gap-8 px-[clamp(22px,5vw,50px)] py-[clamp(90px,12vh,140px)]">
         <Eyebrow>Neuro-wearable de foco</Eyebrow>
         <h1 className="font-display text-hero uppercase leading-[0.95]">
           Desligue o mundo.

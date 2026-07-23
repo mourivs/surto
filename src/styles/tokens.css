@@ -50,16 +50,16 @@
 
   /* — Tipografia (§2) — */
   --font-family-display: "Archivo Black", sans-serif;
-  --font-family-body: "Space Grotesk", sans-serif;
+  --font-family-body: var(--font-plex), ui-monospace, "Space Grotesk", monospace;
 
   --fs-hero: clamp(44px, 7.4vw, 104px);
   --fs-h1: clamp(30px, 3.6vw, 48px);
   --fs-h2: 22px;
   --fs-metric: clamp(32px, 4vw, 56px);
-  --fs-body: 16px;
-  --fs-body-sm: 14px;
-  --fs-label: 11px;
-  --fs-micro: 9px;
+  --fs-body: 17px;
+  --fs-body-sm: 15px;
+  --fs-label: 12px;
+  --fs-micro: 10px;
 
   /* — Espaçamento (§3), escala base 4px — */
   --sp-1: 4px;
@@ -75,7 +75,7 @@
   --sp-45: 180px;
 
   --content-max-width: 1180px;
-  --section-padding-y: clamp(90px, 12vh, 150px);
+  --section-padding-y: clamp(52px, 8vh, 92px);
   --section-padding-x: clamp(22px, 5vw, 50px);
 
   /* — Motion (§5) — */
@@ -85,6 +85,25 @@
   --dur-slow: 900ms;
 
   --radius: 0px;
+}
+
+/*
+ * Modo claro (inverso): fundo verde, elementos em preto. So preto e verde.
+ * Feito remapeando as cores base: bg-blackout vira verde, text-cream vira
+ * preto, e o acento gamma vira preto. Assim o site inteiro inverte sozinho,
+ * e a tela de loading (que usa bg-gamma / text-blackout) aparece OPOSTA:
+ * preta no modo claro, verde no modo escuro.
+ */
+[data-theme="light"] {
+  --blackout: #c6ff00; /* fundo */
+  --carbon: #b4ea00; /* superficie elevada */
+  --carbon-2: #a6da00;
+  --line: #3f5c00; /* divisores escuros sobre verde */
+  --gamma: #0a0a0a; /* o acento vira preto */
+  --cream: #0a0a0a; /* texto principal preto */
+  --grey: #22370a; /* texto secundario */
+  --grey-dim: #3a5410; /* texto terciario */
+  /* magenta continua o detonador, so no pico */
 }
 
 @theme inline {
@@ -125,18 +144,8 @@
   --radius-none: var(--radius);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  :root {
-    --dur-fast: 0ms;
-    --dur: 0ms;
-    --dur-slow: 0ms;
-  }
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
-}
+/*
+ * Nota: o site liga o movimento por decisao de produto (a marca vive das
+ * animacoes). Por isso NAO desligamos tudo em prefers-reduced-motion aqui.
+ * Se um dia quiser um modo calmo, fazer via toggle no proprio site.
+ */

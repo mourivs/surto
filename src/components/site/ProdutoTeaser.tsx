@@ -11,7 +11,7 @@ const specs = [
 
 export function ProdutoTeaser() {
   return (
-    <section className="border-b border-line py-[--section-padding-y]">
+    <section className="border-b border-line py-(--section-padding-y)">
       <div className="mx-auto grid max-w-[1180px] grid-cols-1 items-center gap-11 px-[clamp(22px,5vw,50px)] md:grid-cols-2">
         <div className="relative aspect-square bg-carbon">
           <Image
@@ -34,7 +34,7 @@ export function ProdutoTeaser() {
           <dl className="grid grid-cols-2 gap-6 border-t border-line pt-8">
             {specs.map(([label, value]) => (
               <div key={label} className="flex flex-col gap-1">
-                <dt className="text-micro uppercase tracking-[4px] text-grey-dim">
+                <dt className="text-micro uppercase tracking-[1.5px] text-grey-dim">
                   {label}
                 </dt>
                 <dd className="font-display text-h2">{value}</dd>

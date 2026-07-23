@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ReservarPage() {
   return (
     <main className="flex flex-1 flex-col">
-      <section className="py-[--section-padding-y]">
+      <section className="pt-[clamp(110px,16vh,160px)] pb-(--section-padding-y)">
         <div className="mx-auto grid max-w-[1180px] grid-cols-1 gap-11 px-[clamp(22px,5vw,50px)] md:grid-cols-2">
           <div className="flex flex-col gap-8">
             <Eyebrow>Reservar</Eyebrow>

@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { Eyebrow } from "@/components/site/Eyebrow";
-import { TechnicalOverlay } from "@/components/site/TechnicalOverlay";
+import { ProductViewer } from "@/components/system/ProductViewer";
 import { Table } from "@/components/ui/Table";
 import { Button } from "@/components/ui/Button";
 
@@ -16,7 +15,7 @@ const specs = [
   { item: "Material", valor: "Fibra de carbono" },
   { item: "Sensores", valor: "6 canais EEG" },
   { item: "Autonomia", valor: "14h de sessão contínua" },
-  { item: "Carregamento", valor: "USB-C, 40min para 100%" },
+  { item: "Carregamento", valor: "USB C, 40min para 100%" },
   { item: "Resistência", valor: "IP54" },
   { item: "Conectividade", valor: "Bluetooth 5.3, app SURTO" },
   { item: "Botões", valor: "0" },
@@ -25,14 +24,14 @@ const specs = [
 const anatomia = [
   { codigo: "01", label: "Contato temporal", detalhe: "2 eletrodos secos" },
   { codigo: "02", label: "Contato occipital", detalhe: "4 eletrodos secos" },
-  { codigo: "03", label: "Núcleo de processamento", detalhe: "on-device, sem cloud" },
+  { codigo: "03", label: "Núcleo de processamento", detalhe: "no aparelho, sem cloud" },
   { codigo: "04", label: "Indicador de estado", detalhe: "LED âmbar único" },
 ];
 
 export default function ProdutoPage() {
   return (
     <main className="flex flex-1 flex-col">
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line pt-[clamp(110px,16vh,160px)] pb-(--section-padding-y)">
         <div className="mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
           <Eyebrow>Produto</Eyebrow>
           <h1 className="mt-6 max-w-2xl font-display text-hero uppercase leading-[0.95]">
@@ -44,19 +43,12 @@ export default function ProdutoPage() {
           </p>
         </div>
 
-        <div className="relative mx-auto mt-11 aspect-[16/9] max-w-[1180px] bg-carbon">
-          <Image
-            src="/img/product.webp"
-            alt="SURTO — headband de fibra de carbono, vista frontal"
-            fill
-            sizes="100vw"
-            className="object-contain p-11"
-          />
-          <TechnicalOverlay code="SRT-001" rev="REV.02" />
+        <div className="mx-auto mt-11 max-w-[1180px] px-[clamp(22px,5vw,50px)]">
+          <ProductViewer className="h-[68vh] w-full border border-line" />
         </div>
       </section>
 
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line py-(--section-padding-y)">
         <div className="mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
           <Eyebrow>Ficha técnica</Eyebrow>
           <div className="mt-11">
@@ -72,7 +64,7 @@ export default function ProdutoPage() {
         </div>
       </section>
 
-      <section className="border-b border-line py-[--section-padding-y]">
+      <section className="border-b border-line py-(--section-padding-y)">
         <div className="mx-auto max-w-[1180px] px-[clamp(22px,5vw,50px)]">
           <Eyebrow>Anatomia</Eyebrow>
           <div className="mt-11 grid grid-cols-1 gap-px bg-line md:grid-cols-4">
@@ -91,7 +83,7 @@ export default function ProdutoPage() {
         </div>
       </section>
 
-      <section className="py-[--section-padding-y]">
+      <section className="py-(--section-padding-y)">
         <div className="mx-auto flex max-w-[1180px] flex-col items-start gap-8 px-[clamp(22px,5vw,50px)]">
           <h2 className="font-display text-h1 uppercase leading-tight">
             Especificação lida. Decisão tomada.

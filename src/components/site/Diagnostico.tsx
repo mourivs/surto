@@ -3,7 +3,7 @@ import { Eyebrow } from "@/components/site/Eyebrow";
 
 export function Diagnostico() {
   return (
-    <section className="relative border-b border-line py-[--section-padding-y]">
+    <section className="relative border-b border-line py-(--section-padding-y)">
       <Grain opacity={0.03} />
       <div className="relative mx-auto grid max-w-[1180px] grid-cols-1 gap-11 px-[clamp(22px,5vw,50px)] md:grid-cols-[1fr_2fr]">
         <Eyebrow>Diagnóstico</Eyebrow>

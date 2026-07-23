@@ -7,7 +7,7 @@ import { reservarAction, type ReservaState } from "./actions";
 const initialState: ReservaState = { status: "idle" };
 
 const fieldClasses =
-  "w-full border border-line bg-transparent px-4 py-3 text-body text-cream placeholder:text-grey-dim focus:border-gamma outline-none transition-colors duration-[--dur-fast]";
+  "w-full border border-line bg-transparent px-4 py-3 text-body text-cream placeholder:text-grey-dim focus:border-gamma outline-none transition-colors duration-(--dur-fast)";
 
 export function ReservaForm() {
   const [state, formAction, pending] = useActionState(
@@ -32,7 +32,7 @@ export function ReservaForm() {
   return (
     <form action={formAction} className="flex max-w-md flex-col gap-6">
       <div className="flex flex-col gap-2">
-        <label htmlFor="name" className="text-label uppercase tracking-[3px] text-grey-dim">
+        <label htmlFor="name" className="text-label uppercase tracking-[1px] text-grey-dim">
           Nome
         </label>
         <input id="name" name="name" className={fieldClasses} autoComplete="name" />
@@ -42,7 +42,7 @@ export function ReservaForm() {
       </div>
 
       <div className="flex flex-col gap-2">
-        <label htmlFor="email" className="text-label uppercase tracking-[3px] text-grey-dim">
+        <label htmlFor="email" className="text-label uppercase tracking-[1px] text-grey-dim">
           Email
         </label>
         <input id="email" name="email" type="email" className={fieldClasses} autoComplete="email" />
@@ -53,7 +53,7 @@ export function ReservaForm() {
 
       <div className="grid grid-cols-[1fr_80px] gap-4">
         <div className="flex flex-col gap-2">
-          <label htmlFor="city" className="text-label uppercase tracking-[3px] text-grey-dim">
+          <label htmlFor="city" className="text-label uppercase tracking-[1px] text-grey-dim">
             Cidade
           </label>
           <input id="city" name="city" className={fieldClasses} autoComplete="address-level2" />
@@ -62,7 +62,7 @@ export function ReservaForm() {
           )}
         </div>
         <div className="flex flex-col gap-2">
-          <label htmlFor="state" className="text-label uppercase tracking-[3px] text-grey-dim">
+          <label htmlFor="state" className="text-label uppercase tracking-[1px] text-grey-dim">
             UF
           </label>
           <input id="state" name="state" maxLength={2} className={fieldClasses} autoComplete="address-level1" />

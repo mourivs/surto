@@ -3,7 +3,7 @@ import { Eyebrow } from "@/components/site/Eyebrow";
 
 export function AppTeaser() {
   return (
-    <section className="border-b border-line py-[--section-padding-y]">
+    <section className="border-b border-line py-(--section-padding-y)">
       <div className="mx-auto grid max-w-[1180px] grid-cols-1 items-center gap-11 px-[clamp(22px,5vw,50px)] md:grid-cols-2">
         <div className="flex flex-col gap-8 md:order-1">
           <Eyebrow>O app</Eyebrow>

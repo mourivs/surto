@@ -42,3 +42,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# originais pesados do Firefly (fora do site)
+/_firefly-originais
+# midia nao usada
+/public/video/surto-scrub.mp4
+/public/video/surto-loop.webm

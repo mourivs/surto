@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/Button";
 
 export function CtaFinal() {
   return (
-    <section className="py-[--section-padding-y]">
+    <section className="py-(--section-padding-y)">
       <div className="mx-auto flex max-w-[1180px] flex-col items-start gap-8 px-[clamp(22px,5vw,50px)]">
         <h2 className="font-display text-hero uppercase leading-[0.95]">
           Reserve o seu.
